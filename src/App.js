@@ -202,7 +202,7 @@ export default function HabitTracker() {
                   <div className="space-y-4">
                     {habits.map((habit) => {
                       const todayDate = new Date().toISOString().split('T')[0];
-                      const completedToday = habit.completions[todayDate];
+                      
                       const streak = getStreak(habit);
                       const totalCompletions = getTotalCompletions(habit);
                       
